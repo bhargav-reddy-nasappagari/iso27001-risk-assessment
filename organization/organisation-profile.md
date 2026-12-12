@@ -21,7 +21,7 @@ verified real-world entity.
   Industry                   Software Development and IT Services
   Location                   India (hypothetical)
   Organisation size          35 employees
-  Operating model            Hybrid software development and IT services
+  Business Operating model   Hybrid software development and IT services
   Assessment framework       ISO/IEC 27001:2022
   Risk-management guidance   ISO/IEC 27005:2022
 
