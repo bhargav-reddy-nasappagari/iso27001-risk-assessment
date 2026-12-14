@@ -141,4 +141,4 @@ After the questionnaire is reviewed and populated with appropriately labelled sc
 - identification of unknowns requiring further scenario definition;
 - threat, vulnerability, and risk scenario development in Milestone 03.
 
-**Current status:** Questionnaire structure prepared. This document does not assert that organisational responses or simulated observations have been completed.
+**Current status:** Questionnaire structure reviewed and approved. The questionnaire is frozen as version 1.0. Organisational responses, simulated observations, and supporting evidence records remain pending.
